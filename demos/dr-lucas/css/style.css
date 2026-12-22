@@ -1580,8 +1580,3 @@ h1 em, h2 em {
 .site-header { top: 36px; }
 body { padding-top: 36px; }
 @media (max-width: 520px) { .demo-strip { padding: 0 14px; font-size: 12.5px; } .demo-strip span { display: none; } }
-
-/* Vitrine da Alidade: espaço no lugar das fotos de pacientes */
-.foto-reservada { display: grid; place-content: center; gap: 6px; padding: 24px; text-align: center; background: linear-gradient(90deg, #e9e1d4 50%, #ded3c2 50%); color: #4b4234; }
-.foto-reservada p { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-size: 30px; line-height: 1.1; }
-.foto-reservada span { font-size: 14px; }
