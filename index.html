@@ -1,302 +1,771 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alidade | Sistemas, sites e IA para clínicas de alto padrão</title>
-<meta name="description" content="Organizamos o atendimento, a gestão e a presença digital da sua clínica, da estrutura essencial às operações multi-especialidade com automação inteligente.">
-<meta name="theme-color" content="#F8F7F4">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Alidade">
-<meta property="og:title" content="Sistemas, sites e IA sob medida para clínicas que operam em alto padrão">
-<meta property="og:description" content="Organizamos o atendimento, a gestão e a presença digital da sua clínica.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- Fontes sem bloquear a primeira pintura -->
-<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400..600&display=swap">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400..600&display=swap"></noscript>
-<script src="main.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alidade | Sistemas, sites e IA para clínicas de alto padrão</title>
+  <meta name="description" content="Sistemas sob medida, sites institucionais de alto padrão e consultoria prática em IA para clínicas, médicos e empresas de serviço." />
+  <meta name="theme-color" content="#F8F7F4" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Alidade" />
+  <meta property="og:title" content="Sistemas, sites e IA sob medida para clínicas que operam em alto padrão" />
+  <meta property="og:description" content="Organizamos o atendimento, a gestão e a presença digital da sua clínica." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Fontes sem bloquear a primeira pintura -->
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400..600&display=swap" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400..600&display=swap" /></noscript>
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
 </head>
-<body>
+<body class="bg-canvas text-ink selection:bg-pine selection:text-white">
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-pine focus:text-white focus:px-4 focus:py-2 focus:rounded-md">
+    Pular para o conteúdo
+  </a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="marca" viewBox="0 0 32 32">
-    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path vector-effect="non-scaling-stroke" d="M26.63 13.15A11 11 0 1 1 18.85 5.37"/><path vector-effect="non-scaling-stroke" d="M5 27L28 4"/></g>
-  </symbol>
-  <symbol id="seta" viewBox="0 0 20 12"><path d="M0 6h18M13.5 1.5L18 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
-</svg>
-
-<a class="pular" href="#conteudo">Pular para o conteúdo</a>
-
-<header class="topo">
-  <a class="logo" href="#inicio" aria-label="Alidade, início"><svg aria-hidden="true"><use href="#marca"/></svg><span>ALIDADE</span></a>
-  <nav id="nav" aria-label="Principal">
-    <a href="#sistemas">Sistemas</a>
-    <a href="#sites">Sites</a>
-    <a href="#ia">Consultoria em IA</a>
-    <a href="#metodo">Método</a>
-    <a href="#sobre">Sobre</a>
-  </nav>
-  <div class="topo-acoes">
-    <a class="botao" href="#contato">Agendar<span class="so-largo">&nbsp;apresentação</span></a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  </div>
-</header>
-
-<main id="conteudo">
-
-<section class="hero" id="inicio">
-  <div class="hero-texto">
-    <p class="rotulo">Tecnologia para clínicas &amp; empresas</p>
-    <h1>Sistemas, sites e IA sob medida para clínicas que operam em <em>alto padrão.</em></h1>
-    <p class="sub">Organizamos o atendimento, a gestão e a presença digital da sua clínica — da estrutura essencial às operações multi-especialidade com automação inteligente.</p>
-    <div class="acoes">
-      <a class="botao" href="#contato">Agendar apresentação</a>
-      <a class="link" href="#sistemas">Ver níveis de sistema <svg aria-hidden="true"><use href="#seta"/></svg></a>
-    </div>
-  </div>
-
-  <div class="palco" role="img" aria-label="Tela de exemplo do sistema: agenda do dia, ficha de uma paciente e confirmação de consulta pelo WhatsApp. Dados fictícios.">
-    <div class="janela" aria-hidden="true">
-      <div class="janela-topo"><b>Quinta, 14 de janeiro</b><span class="abas"><i class="ativa">Dia</i><i>Semana</i></span></div>
-      <div class="janela-corpo">
-        <div class="agenda">
-          <div class="hora"><time>08:30</time><div><b>Renato Vilela</b><span>Retorno</span></div><small>Atendido</small></div>
-          <div class="hora"><time>09:15</time><div><b>Lívia Prado</b><span>Primeira consulta</span></div><small>Em sala</small></div>
-          <div class="hora ativa"><time>10:30</time><div><b>Helena Duarte</b><span>Avaliação anual</span></div><small>Confirmada</small></div>
-          <div class="hora"><time>11:15</time><div class="livre">Horário livre</div></div>
-          <div class="hora"><time>14:00</time><div><b>Caio Menezes</b><span>Procedimento</span></div><small>Confirmada</small></div>
-          <div class="hora"><time>15:30</time><div><b>Teresa Lobo</b><span>Retorno</span></div><small>Aguardando</small></div>
-        </div>
-        <div class="ficha">
-          <div class="ficha-nome"><span class="iniciais">HD</span><div><b>Helena Duarte</b><span>42 anos, paciente desde 2021</span></div></div>
-          <dl>
-            <div><dt>Alergias</dt><dd>Dipirona</dd></div>
-            <div><dt>Última consulta</dt><dd>16 jan 2026</dd></div>
-            <div><dt>Atendimento</dt><dd>Particular</dd></div>
-          </dl>
-          <p class="evolucao"><b>Última evolução</b>Quadro estável. Exames de controle solicitados.</p>
-        </div>
-      </div>
-    </div>
-    <div class="conversa" aria-hidden="true">
-      <p class="conversa-topo"><b>Recepção</b><span>WhatsApp</span></p>
-      <p class="balao">Olá, Helena. Podemos confirmar sua consulta de quinta, às 10h30?</p>
-      <p class="balao dela">Confirmado, obrigada!</p>
-      <p class="conversa-fim">Agenda atualizada</p>
-    </div>
-  </div>
-</section>
-
-<ul class="confianca">
-  <li>Arquitetura alinhada à LGPD</li>
-  <li>Dados e propriedade em nome da clínica</li>
-  <li>Implantação acompanhada de ponta a ponta</li>
-</ul>
-
-<section class="faixa" id="sistemas">
-  <div class="abertura">
-    <p class="rotulo">01 / Sistemas</p>
-    <h2>Três níveis de arquitetura, para cada <em>momento da clínica.</em></h2>
-    <p>Cada nível contém o anterior. A clínica começa onde faz sentido e avança sem trocar de sistema.</p>
-  </div>
-  <div class="niveis">
-    <article class="nivel">
-      <svg class="arco" viewBox="0 0 120 120" aria-hidden="true"><path class="trilha" d="M106 114A100 100 0 0 0 6 14"/><path class="trecho" d="M106 114A100 100 0 0 0 99.97 79.8"/><path class="eixo" d="M6 114L107.5 77.1"/></svg>
-      <p class="rotulo">Nível 01</p>
-      <h3>Básico <span>Essencial</span></h3>
-      <p class="para">Para consultórios e médicos estruturando sua operação.</p>
-      <ul>
-        <li>Agenda e cadastro de pacientes</li>
-        <li>Histórico e evolução dos atendimentos</li>
-        <li>Organização financeira básica</li>
-        <li>Integração com o site institucional para captação</li>
-      </ul>
-      <a class="link" href="#form-contato" data-interesse="Sistema Básico" data-mensagem="Olá, Miguel. Tenho interesse em conhecer o sistema Básico da Alidade para minha clínica.">Consultar nível Básico <svg aria-hidden="true"><use href="#seta"/></svg></a>
-    </article>
-    <article class="nivel">
-      <svg class="arco" viewBox="0 0 120 120" aria-hidden="true"><path class="trilha" d="M106 114A100 100 0 0 0 6 14"/><path class="trecho" d="M106 114A100 100 0 0 0 76.7 43.3"/><path class="eixo" d="M6 114L82.4 37.6"/></svg>
-      <p class="rotulo">Nível 02</p>
-      <h3>Intermediário <span>Clínica em Escala</span></h3>
-      <p class="para">Para clínicas em crescimento e equipes multiprofissionais.</p>
-      <ul>
-        <li class="mais">Tudo do Básico, mais:</li>
-        <li>Confirmações e retornos automáticos no WhatsApp</li>
-        <li>Assinatura eletrônica de termos e documentos</li>
-        <li>Permissões por perfil: recepção, médico e gestão</li>
-        <li>Controle de repasses, comissões e estoque</li>
-      </ul>
-      <a class="link" href="#form-contato" data-interesse="Intermediário" data-mensagem="Olá, Miguel. Tenho interesse em conhecer o sistema Intermediário da Alidade para minha clínica.">Consultar nível Intermediário <svg aria-hidden="true"><use href="#seta"/></svg></a>
-    </article>
-    <article class="nivel alto">
-      <svg class="arco" viewBox="0 0 120 120" aria-hidden="true"><path class="trilha" d="M106 114A100 100 0 0 0 6 14"/><path class="trecho" d="M106 114A100 100 0 0 0 31.9 17.4"/><path class="eixo" d="M6 114L33.95 9.7"/></svg>
-      <p class="rotulo">Nível 03</p>
-      <h3>Alto Padrão <span>Sob Medida</span></h3>
-      <p class="para">Para clínicas consolidadas, múltiplas unidades e operações exigentes.</p>
-      <ul>
-        <li class="mais">Tudo do Intermediário, mais:</li>
-        <li>Arquitetura dedicada e integrações personalizadas</li>
-        <li>Painéis executivos em tempo real</li>
-        <li>Fluxos de IA proprietários</li>
-        <li>Acompanhamento contínuo</li>
-      </ul>
-      <a class="link" href="#form-contato" data-interesse="Alto Padrão" data-mensagem="Olá, Miguel. Gostaria de falar sobre um projeto Alto Padrão da Alidade para minha clínica.">Falar sobre projeto Alto Padrão <svg aria-hidden="true"><use href="#seta"/></svg></a>
-    </article>
-  </div>
-</section>
-
-<!-- Vitrine: três modelos conceituais desenhados em código.
-     Para usar um projeto real, troque o conteúdo de .tela por <img src="..." alt="Site da Clínica X">. -->
-<section class="faixa vitrine" id="sites">
-  <div class="abertura">
-    <p class="rotulo">02 / Sites</p>
-    <h2>Um site à altura da <em>sua consulta.</em></h2>
-    <p>Antes de conhecer o consultório, o paciente conhece o site. Ele precisa transmitir o mesmo cuidado.</p>
-  </div>
-  <div class="grade">
-    <figure class="modelo m-largo">
-      <div class="tela lume" aria-hidden="true">
-        <svg class="cena" viewBox="0 0 500 500" preserveAspectRatio="xMidYMax slice">
-          <path fill="#DFCDBB" d="M0 0h500v500H0z"/>
-          <path fill="#EFE2D4" d="M40 0h120l150 400H190zM190 0h110l150 400H340z"/>
-          <path fill="#C5A88D" d="M250 400V205a88 88 0 0 1 176 0v195z"/>
-          <path fill="#AD8C70" d="M250 400V205a88 88 0 0 1 88-88c-40 12-62 46-62 92v191z"/>
-          <path fill="#CBB5A0" d="M0 400h500v100H0z"/>
-          <path fill="#8A6A52" d="M60 330h230v22H60zM80 352h16v62H80zM254 352h16v62h-16z"/>
-          <path fill="#F4EBE1" d="M66 304q0-12 12-12h194q12 0 12 12v26H66z"/>
-          <path fill="#E1D1C0" d="M66 318h218v12H66z"/>
-          <path fill="#F6F0E8" d="M352 400c-22-8-28-30-24-50 3-16 12-20 12-34h32c0 14 9 18 12 34 4 20-2 42-24 50z"/>
-          <path fill="#DCCBB9" d="M358 316h14c0 14 9 18 12 34 4 20-2 42-24 50h-10c20-14 22-50 8-84z"/>
-          <path fill="none" stroke="#5E6B55" stroke-width="3" d="M356 318c-4-50-20-84-46-112M357 318c2-60 12-96 34-130M356 280c-14-20-30-30-52-34M359 262c12-20 26-30 46-34"/>
-          <g fill="#75836A"><ellipse cx="308" cy="203" rx="17" ry="7" transform="rotate(48 308 203)"/><ellipse cx="392" cy="186" rx="17" ry="7" transform="rotate(-58 392 186)"/><ellipse cx="302" cy="245" rx="16" ry="7" transform="rotate(12 302 245)"/><ellipse cx="407" cy="226" rx="16" ry="7" transform="rotate(-14 407 226)"/><ellipse cx="338" cy="232" rx="15" ry="6" transform="rotate(70 338 232)"/><ellipse cx="370" cy="220" rx="15" ry="6" transform="rotate(-72 370 220)"/></g>
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-canvas/85 backdrop-blur-md border-b border-hairline/80">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#topo" class="flex items-center gap-2.5 group">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-pine transition-transform duration-300 group-hover:rotate-12">
+          <path d="M19.5 12A7.5 7.5 0 1 1 12 4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+          <line x1="6.5" y1="17.5" x2="18.5" y2="5.5" stroke="#9E8256" stroke-width="1.35" stroke-linecap="round" />
+          <circle cx="12" cy="12" r="1.4" fill="currentColor" />
         </svg>
-        <div class="mini-topo"><b>Lume</b><span>Tratamentos</span><span>Equipe</span><span>Clínica</span></div>
-        <div class="mini-texto"><strong>Pele cuidada com tempo e critério.</strong><p>Dermatologia clínica e estética em um só lugar.</p><u>Agendar pelo WhatsApp</u></div>
+        <span class="font-sans font-semibold text-sm tracking-[0.22em] text-ink">ALIDADE</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-[13px] text-muted" aria-label="Principal">
+        <a href="#sistemas" class="hover:text-ink transition-colors">Sistemas</a>
+        <a href="#demos" class="hover:text-ink transition-colors">Demonstrações</a>
+        <a href="#sites" class="hover:text-ink transition-colors">Sites</a>
+        <a href="#ia" class="hover:text-ink transition-colors">Consultoria em IA</a>
+        <a href="#metodo" class="hover:text-ink transition-colors">Método</a>
+        <a href="#sobre" class="hover:text-ink transition-colors">Sobre</a>
+        <a href="#duvidas" class="hover:text-ink transition-colors">Dúvidas</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contato" class="inline-flex items-center justify-center bg-pine hover:bg-pineHover text-white text-[13px] font-medium px-4 min-h-[40px] rounded-full transition-colors">
+          Agendar<span class="hidden sm:inline">&nbsp;apresentação</span>
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-hairline bg-white text-ink">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
       </div>
-      <figcaption>Dermatologia, versão desktop</figcaption>
-    </figure>
-
-    <figure class="modelo m-celular">
-      <div class="aparelho"><div class="tela orla" aria-hidden="true">
-        <div class="mini-topo"><b>orla</b><span>Menu</span></div>
-        <div class="mini-texto"><strong>Seu sorriso, com calma.</strong><p>Odontologia sem pressa, do primeiro exame ao acompanhamento.</p></div>
-        <svg class="cena" viewBox="0 0 300 300" preserveAspectRatio="xMidYMax slice">
-          <path fill="#C4D0CE" d="M0 190q80-34 160-14t140-10v134H0z"/><path fill="#AEBFBC" d="M0 238q90-26 170-6t130-6v74H0z"/>
-          <path fill="#5F7A77" d="M62 246c0-30 38-44 88-44s92 14 92 42-40 40-92 40-88-10-88-38z"/><path fill="#76908D" d="M66 238c6-24 40-36 84-36s80 11 90 33c-20-12-52-15-90-15s-66 5-84 18z"/>
-          <path fill="#DCD5C9" d="M88 184c0-24 28-36 66-36s66 12 66 34-30 34-68 34-64-10-64-32z"/><path fill="#EEE9E0" d="M91 176c6-19 31-28 63-28s57 8 65 25c-16-8-38-10-65-10s-48 4-63 13z"/>
-          <path fill="#91A7A3" d="M112 134c0-18 18-28 42-28s44 9 44 26-20 27-44 27-42-8-42-25z"/><path fill="#A9BBB8" d="M115 127c5-13 20-21 39-21s36 6 42 19c-11-6-25-8-42-8s-30 3-39 10z"/>
-          <path fill="#F8F5EF" d="M130 90c0-13 11-20 25-20s27 7 27 19-12 19-27 19-25-6-25-18z"/>
-        </svg>
-        <u>Agendar pelo WhatsApp</u>
-      </div></div>
-      <figcaption>Odontologia, versão celular</figcaption>
-    </figure>
-
-    <figure class="modelo m-menor">
-      <div class="tela eixo-site" aria-hidden="true">
-        <svg class="cena" viewBox="0 0 400 400" preserveAspectRatio="xMaxYMid slice"><g id="vertebras"><rect x="205" y="-14" width="86" height="34" rx="12" fill="#E9E2D6" transform="rotate(-10 248 3)"/><rect x="190" y="34" width="92" height="36" rx="12" fill="#E3DACC" transform="rotate(-9 236 52)"/><rect x="178" y="84" width="98" height="38" rx="13" fill="#DCD2C2" transform="rotate(-4 227 103)"/><rect x="176" y="136" width="104" height="40" rx="13" fill="#D3C7B4" transform="rotate(3 228 156)"/><rect x="186" y="190" width="110" height="42" rx="14" fill="#9E8256" transform="rotate(9 241 211)"/><rect x="206" y="246" width="116" height="44" rx="14" fill="#C5B7A2" transform="rotate(10 264 268)"/><rect x="222" y="304" width="122" height="46" rx="15" fill="#B8A992" transform="rotate(5 283 327)"/><rect x="224" y="364" width="128" height="48" rx="15" fill="#AB9B83" transform="rotate(-3 288 388)"/></g></svg>
-        <div class="mini-topo"><b>Instituto Eixo</b><span>Coluna</span><span>Joelho</span><span>Equipe</span></div>
-        <div class="mini-texto"><strong>Voltar a se mover com segurança.</strong><p>Ortopedia e reabilitação.</p><u>Agendar avaliação</u></div>
-      </div>
-      <figcaption>Ortopedia, versão desktop</figcaption>
-    </figure>
-
-    <ul class="resultados">
-      <li><h3>Estética que sustenta a consulta particular</h3><p>Tipografia, imagem e texto no mesmo nível do seu atendimento.</p></li>
-      <li><h3>Carregamento instantâneo no celular</h3><p>O paciente chega pelo Instagram ou pelo Google e vê a página na hora.</p></li>
-      <li><h3>Caminho direto para o WhatsApp</h3><p>De qualquer ponto da página, agendar fica a um toque.</p></li>
-    </ul>
-  </div>
-  <p class="aviso">Modelos conceituais criados pela Alidade. As clínicas mostradas são fictícias.</p>
-</section>
-
-<section class="escura" id="ia">
-  <div class="ia-abertura">
-    <p class="rotulo">03 / Consultoria em IA</p>
-    <h2>IA aplicada na <em>rotina real</em> — sem ruído e sem promessa vazia.</h2>
-    <p>Para clínicas e também para empresas de outras áreas que querem tecnologia trabalhando no dia a dia.</p>
-    <a class="botao claro" href="#form-contato" data-interesse="Consultoria de IA" data-mensagem="Olá, Miguel. Tenho interesse na consultoria de IA da Alidade.">Falar sobre consultoria</a>
-  </div>
-  <ol class="frentes">
-    <li><h3>Atendimento e retorno inteligentes</h3><p>Triagem rápida, respostas iniciais e reativação de pacientes e clientes, sem parecer um robô genérico.</p><p class="exemplo"><span>Na prática</span>O paciente que não voltou para o retorno recebe um convite, revisado pela recepção.</p></li>
-    <li><h3>Menos rotina manual na gestão</h3><p>Automação de documentos, resumos, cobranças, planilhas e relatórios recorrentes.</p><p class="exemplo"><span>Na prática</span>O relatório do mês chega pronto para conferir, em vez de ser montado à mão.</p></li>
-    <li><h3>Treinamento prático da equipe</h3><p>Consultoria direta para a equipe usar IA com método e segurança de dados.</p><p class="exemplo"><span>Na prática</span>Cada pessoa aprende nas próprias tarefas e sabe quais dados não deve compartilhar.</p></li>
-  </ol>
-</section>
-
-<section class="faixa" id="metodo">
-  <div class="abertura">
-    <p class="rotulo">04 / Método</p>
-    <h2>Do diagnóstico ao suporte, em <em>quatro passos.</em></h2>
-  </div>
-  <ol class="passos">
-    <li><span class="num">01</span><h3>Diagnóstico da clínica</h3><p>Entendemos a rotina, a equipe e o que hoje depende de papel, planilha ou memória.</p></li>
-    <li><span class="num">02</span><h3>Apresentação da arquitetura</h3><p>Você vê o nível indicado, as telas e o escopo antes de decidir.</p></li>
-    <li><span class="num">03</span><h3>Implantação assistida</h3><p>Configuramos, migramos os dados e acompanhamos a equipe nos primeiros usos.</p></li>
-    <li><span class="num">04</span><h3>Suporte e evolução</h3><p>O sistema continua recebendo ajustes conforme a clínica cresce.</p></li>
-  </ol>
-</section>
-
-<section class="faixa sobre" id="sobre">
-  <div class="abertura">
-    <p class="rotulo">05 / Atendimento direto</p>
-    <h2>Você fala com quem <em>responde pelo projeto.</em></h2>
-  </div>
-  <!-- FOTOS: troque cada <div class="retrato">…</div> por
-       <img class="retrato" src="miguel.jpg" alt="Miguel" width="800" height="900" loading="lazy"> -->
-  <div class="pessoas">
-    <article>
-      <div class="retrato" aria-hidden="true"><span>M</span></div>
-      <div><p class="rotulo">Comercial &amp; relacionamento com clínicas</p><h3>Miguel</h3><p>Conduz a apresentação, entende o momento da clínica e monta a proposta sob medida.</p></div>
-    </article>
-    <article>
-      <div class="retrato pinho" aria-hidden="true"><svg><use href="#marca"/></svg></div>
-      <div><p class="rotulo">Arquitetura de tecnologia, sistemas &amp; IA</p><h3>Direção técnica</h3><p>Garante a engenharia, a segurança, o design e a entrega técnica de cada projeto.</p></div>
-    </article>
-  </div>
-</section>
-
-<section class="contato" id="contato">
-  <div class="contato-texto">
-    <div class="retrato pequeno" aria-hidden="true"><span>M</span></div>
-    <h2>Converse com o Miguel para ver os sistemas <em>em funcionamento.</em></h2>
-    <a class="botao" id="chamar" href="#form-contato" data-mensagem="Olá, Miguel. Gostaria de agendar uma apresentação da Alidade.">Chamar no WhatsApp</a>
-    <p class="horario">Resposta rápida em horário comercial.</p>
-  </div>
-  <form id="form-contato">
-    <p><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></p>
-    <p><label for="f-clinica">Clínica ou empresa</label><input id="f-clinica" name="clinica" autocomplete="organization" required></p>
-    <p><label for="f-whats">WhatsApp</label><input id="f-whats" name="whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" minlength="10" required></p>
-    <fieldset>
-      <legend>Interesse</legend>
-      <div class="opcoes">
-        <label><input type="radio" name="interesse" value="Sistema Básico" required><span>Sistema Básico</span></label>
-        <label><input type="radio" name="interesse" value="Intermediário"><span>Intermediário</span></label>
-        <label><input type="radio" name="interesse" value="Alto Padrão"><span>Alto Padrão</span></label>
-        <label><input type="radio" name="interesse" value="Site Institucional"><span>Site Institucional</span></label>
-        <label><input type="radio" name="interesse" value="Consultoria de IA"><span>Consultoria de IA</span></label>
-      </div>
-    </fieldset>
-    <button class="botao" type="submit">Agendar apresentação</button>
-    <p class="privacidade">Usamos estes dados apenas para responder ao seu contato.</p>
-    <div id="pronta" role="status" hidden>
-      <p id="pronta-aviso"></p>
-      <blockquote id="pronta-texto"></blockquote>
-      <button class="link" type="button" id="copiar">Copiar mensagem</button>
     </div>
-  </form>
-</section>
 
-</main>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-hairline bg-canvas px-5 py-4 space-y-3">
+      <div class="flex flex-col space-y-2.5 text-sm text-muted">
+        <a href="#sistemas" class="mobile-nav-link py-2 text-base hover:text-ink">Sistemas</a>
+        <a href="#demos" class="mobile-nav-link py-2 text-base hover:text-ink">Demonstrações</a>
+        <a href="#sites" class="mobile-nav-link py-2 text-base hover:text-ink">Sites</a>
+        <a href="#ia" class="mobile-nav-link py-2 text-base hover:text-ink">Consultoria em IA</a>
+        <a href="#metodo" class="mobile-nav-link py-2 text-base hover:text-ink">Método</a>
+        <a href="#sobre" class="mobile-nav-link py-2 text-base hover:text-ink">Sobre</a>
+        <a href="#duvidas" class="mobile-nav-link py-2 text-base hover:text-ink">Dúvidas</a>
+      </div>
+      <a href="#contato" class="mobile-nav-link inline-flex w-full items-center justify-center bg-pine text-white text-sm font-medium px-4 py-2.5 rounded-full">
+        Agendar apresentação
+      </a>
+    </div>
+  </header>
 
-<footer>
-  <a class="logo" href="#inicio" aria-label="Alidade, voltar ao início"><svg aria-hidden="true"><use href="#marca"/></svg><span>ALIDADE</span></a>
-  <nav aria-label="Rodapé"><a href="#sistemas">Sistemas</a><a href="#sites">Sites</a><a href="#ia">Consultoria em IA</a><a href="#metodo">Método</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
-  <p>© <span id="ano">2026</span> Alidade. Tecnologia para clínicas e empresas.</p>
-</footer>
+  <main id="conteudo">
+    <!-- Hero -->
+    <section id="topo" class="pt-14 pb-16 sm:pt-20 sm:pb-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <div class="lg:col-span-5 space-y-6">
+            <p class="mono-label text-brassInk">Tecnologia para clínicas &amp; empresas</p>
+            <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.05] text-ink">
+              Sistemas, sites e IA sob medida para clínicas que operam em <em class="italic text-pine">alto padrão.</em>
+            </h1>
+            <p class="text-base sm:text-[17px] leading-relaxed text-muted max-w-xl">
+              Organizamos o atendimento, a gestão e a presença digital da sua clínica — da estrutura essencial às operações multi-especialidade com automação inteligente.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#contato" class="inline-flex items-center justify-center bg-pine hover:bg-pineHover text-white text-sm font-medium px-6 py-3 rounded-full transition-colors">
+                Agendar apresentação
+              </a>
+              <a href="#demos" class="inline-flex items-center gap-2 text-sm font-medium text-ink hover:text-pine transition-colors px-2 py-3">
+                <span>Testar as demonstrações</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Clinical UI Demo -->
+          <div class="lg:col-span-7">
+            <div class="bg-stone/90 border border-hairline rounded-2xl p-3 sm:p-4">
+              <div class="bg-white border border-hairline rounded-xl overflow-hidden shadow-[0_20px_50px_-30px_rgba(20,24,23,0.18)]">
+                <!-- Window bar -->
+                <div class="px-4 py-3 border-b border-hairline flex items-center justify-between gap-2 bg-canvas/60">
+                  <div>
+                    <p id="agenda-date-label" class="text-xs font-semibold text-ink">Quinta, 14 de janeiro</p>
+                    <p class="text-[11px] text-muted">Clique em um paciente para testar a ficha</p>
+                  </div>
+                  <div class="inline-flex rounded-full bg-stone p-0.5 text-[11px] font-medium" role="tablist" aria-label="Visualização da agenda">
+                    <button id="view-dia" type="button" role="tab" aria-selected="true" class="px-3 py-1 rounded-full bg-white text-ink shadow-sm transition-colors">Dia</button>
+                    <button id="view-semana" type="button" role="tab" aria-selected="false" class="px-3 py-1 rounded-full text-muted hover:text-ink transition-colors">Semana</button>
+                  </div>
+                </div>
+
+                <!-- Day view -->
+                <div id="hero-day-view" class="grid sm:grid-cols-12 divide-y sm:divide-y-0 sm:divide-x divide-hairline">
+                  <!-- Schedule List -->
+                  <div class="sm:col-span-6 p-2.5 space-y-1 min-h-[309px]" id="patient-list" role="listbox" aria-label="Pacientes do dia">
+                    <!-- Rendered by JS -->
+                  </div>
+
+                  <!-- Patient Detail + WhatsApp -->
+                  <div class="sm:col-span-6 p-4 flex flex-col justify-between gap-4 bg-canvas/30">
+                    <div id="patient-detail" class="space-y-3 min-h-[192px] transition-opacity duration-200">
+                      <!-- Rendered by JS -->
+                    </div>
+
+                    <!-- WhatsApp Live Card -->
+                    <div class="rounded-lg border border-hairline bg-white p-3 space-y-2">
+                      <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-semibold text-ink">Recepção</span>
+                        <span class="mono-label text-[11px] text-pine">WhatsApp</span>
+                      </div>
+                      <p id="wa-outgoing" class="min-h-[48px] text-[11.5px] leading-snug text-muted bg-canvas px-2.5 py-2 rounded-md"></p>
+                      <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 min-h-[29px]">
+                        <p id="wa-reply" class="text-[11.5px] leading-snug text-ink bg-pine/10 px-2.5 py-1.5 rounded-md font-medium"></p>
+                        <span id="wa-status" class="text-[11px] font-medium text-pine whitespace-nowrap"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Week summary view -->
+                <div id="hero-week-view" class="hidden p-4 space-y-3">
+                  <div class="grid grid-cols-5 gap-2 text-center">
+                    <div class="rounded-lg border border-hairline bg-canvas/50 p-2.5">
+                      <p class="mono-label text-[11px] text-muted">Seg</p>
+                      <p class="text-lg font-semibold text-ink mt-1">11</p><p class="text-[11px] text-muted leading-tight">consultas</p>
+                      <p class="text-[11px] text-pine mt-0.5">100% conf.</p>
+                    </div>
+                    <div class="rounded-lg border border-hairline bg-canvas/50 p-2.5">
+                      <p class="mono-label text-[11px] text-muted">Ter</p>
+                      <p class="text-lg font-semibold text-ink mt-1">14</p><p class="text-[11px] text-muted leading-tight">consultas</p>
+                      <p class="text-[11px] text-pine mt-0.5">100% conf.</p>
+                    </div>
+                    <div class="rounded-lg border border-hairline bg-canvas/50 p-2.5">
+                      <p class="mono-label text-[11px] text-muted">Qua</p>
+                      <p class="text-lg font-semibold text-ink mt-1">12</p><p class="text-[11px] text-muted leading-tight">consultas</p>
+                      <p class="text-[11px] text-pine mt-0.5">92% conf.</p>
+                    </div>
+                    <div class="rounded-lg border border-pine bg-pine/5 p-2.5">
+                      <p class="mono-label text-[11px] text-pine">Qui</p>
+                      <p class="text-lg font-semibold text-pine mt-1">13</p><p class="text-[11px] text-muted leading-tight">consultas</p>
+                      <p class="text-[11px] text-pine mt-0.5">Hoje</p>
+                    </div>
+                    <div class="rounded-lg border border-hairline bg-canvas/50 p-2.5">
+                      <p class="mono-label text-[11px] text-muted">Sex</p>
+                      <p class="text-lg font-semibold text-ink mt-1">9</p><p class="text-[11px] text-muted leading-tight">consultas</p>
+                      <p class="text-[11px] text-brassInk mt-0.5">3 vagas</p>
+                    </div>
+                  </div>
+                  <div class="rounded-lg border border-hairline bg-white p-3 flex items-center justify-between text-xs">
+                    <span class="text-muted">Taxa de confirmação automática no WhatsApp</span>
+                    <span class="font-semibold text-pine">96% esta semana</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust bar -->
+        <div class="mt-14 pt-6 border-t border-hairline grid sm:grid-cols-3 gap-4 text-[13px] text-muted">
+          <div class="flex items-center gap-2.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-pine"></span>
+            <span>Arquitetura alinhada à LGPD</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-pine"></span>
+            <span>Dados e propriedade em nome da clínica</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-pine"></span>
+            <span>Implantação acompanhada de ponta a ponta</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Sistemas -->
+    <section id="sistemas" class="py-20 border-t border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl space-y-3 reveal">
+          <p class="mono-label text-brassInk">01 / Sistemas</p>
+          <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+            Três níveis de arquitetura, para cada <em class="italic text-pine">momento da clínica.</em>
+          </h2>
+          <p class="text-[15px] text-muted leading-relaxed">
+            Cada nível contém o anterior. A clínica começa onde faz sentido e avança sem trocar de sistema.
+          </p>
+        </div>
+
+        <!-- Silent Clinic-Stage Selector -->
+        <div class="mt-8 flex flex-wrap items-center gap-2.5 reveal" role="group" aria-label="Qual é o momento da sua clínica?">
+          <span class="text-xs text-muted mr-1">Momento da clínica:</span>
+          <button type="button" aria-pressed="false" data-stage="basico" class="stage-btn text-sm font-medium px-4 min-h-[44px] rounded-full border border-hairline bg-white text-muted hover:text-ink transition-all">
+            Consultório individual
+          </button>
+          <button type="button" aria-pressed="true" data-stage="intermediario" class="stage-btn text-sm font-medium px-4 min-h-[44px] rounded-full border border-pine bg-pine text-white transition-all">
+            Clínica com equipe
+          </button>
+          <button type="button" aria-pressed="false" data-stage="altopadrao" class="stage-btn text-sm font-medium px-4 min-h-[44px] rounded-full border border-hairline bg-white text-muted hover:text-ink transition-all">
+            Múltiplas unidades / sob medida
+          </button>
+        </div>
+
+        <!-- 3 Tiers -->
+        <div class="mt-8 grid lg:grid-cols-3 gap-6">
+          <!-- Tier 1 -->
+          <article id="card-basico" class="tier-card bg-white border border-hairline rounded-2xl p-7 flex flex-col justify-between transition-all duration-300 reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="mono-label text-muted">Nível 01</span>
+                <span data-badge="basico" class="hidden mono-label text-[11px] text-pine bg-pine/10 px-2.5 py-1 rounded-full">Indicado</span>
+              </div>
+              <h3 class="font-serif-display text-3xl text-ink">Básico <span class="italic text-muted text-2xl">Essencial</span></h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Para consultórios e médicos estruturando sua operação com clareza.</p>
+              <ul class="mt-6 space-y-3 text-sm text-ink/90 border-t border-hairline pt-6">
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Agenda e cadastro completo de pacientes</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Histórico e evolução dos atendimentos</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Organização financeira básica</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Integração com o site institucional para captação</span></li>
+              </ul>
+            </div>
+            <div class="mt-8">
+              <a href="demo.html#basico/plataforma" class="inline-flex items-center justify-between w-full min-h-[48px] text-sm font-medium text-pine hover:text-pineHover border-t border-hairline transition-colors">
+                <span>Abrir demonstração</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+  <button type="button" data-select-interest="Sistema Básico" class="tier-cta inline-flex items-center justify-between w-full text-sm font-medium text-ink hover:text-pine border-t border-hairline min-h-[48px] transition-colors">
+              <span>Consultar nível Básico</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            </div>
+          </article>
+
+          <!-- Tier 2 -->
+          <article id="card-intermediario" class="tier-card tier-highlight bg-white border border-hairline rounded-2xl p-7 flex flex-col justify-between transition-all duration-300 reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="mono-label text-pine">Nível 02</span>
+                <span data-badge="intermediario" class="mono-label text-[11px] text-pine bg-pine/10 px-2.5 py-1 rounded-full">Indicado</span>
+              </div>
+              <h3 class="font-serif-display text-3xl text-ink">Intermediário <span class="italic text-pine text-2xl">Clínica em Escala</span></h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">Para clínicas em crescimento e equipes multiprofissionais.</p>
+              <ul class="mt-6 space-y-3 text-sm text-ink/90 border-t border-hairline pt-6">
+                <li class="flex items-start gap-2.5 font-medium text-pine"><span class="mt-0.5">+</span><span>Tudo do Básico, mais:</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Confirmações e retornos automáticos no WhatsApp</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Assinatura eletrônica de termos e documentos</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Permissões por perfil: recepção, médico e gestão</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine mt-0.5">—</span><span>Controle de repasses, comissões e estoque</span></li>
+              </ul>
+            </div>
+            <div class="mt-8">
+              <a href="demo.html#intermediario/plataforma" class="inline-flex items-center justify-between w-full min-h-[48px] text-sm font-medium text-pine hover:text-pineHover border-t border-hairline transition-colors">
+                <span>Abrir demonstração</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+  <button type="button" data-select-interest="Intermediário" class="tier-cta inline-flex items-center justify-between w-full text-sm font-medium text-pine hover:text-pineHover border-t border-hairline min-h-[48px] transition-colors">
+              <span>Consultar nível Intermediário</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            </div>
+          </article>
+
+          <!-- Tier 3 -->
+          <article id="card-altopadrao" class="tier-card bg-mineral text-white border border-white/10 rounded-2xl p-7 flex flex-col justify-between transition-all duration-300 reveal">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="mono-label text-brass">Nível 03</span>
+                <span data-badge="altopadrao" class="hidden mono-label text-[11px] text-brass bg-brass/15 px-2.5 py-1 rounded-full">Indicado</span>
+              </div>
+              <h3 class="font-serif-display text-3xl text-white">Alto Padrão <span class="italic text-brass text-2xl">Sob Medida</span></h3>
+              <p class="text-sm text-white/70 mt-2 leading-relaxed">Para clínicas consolidadas, múltiplas unidades e operações exigentes.</p>
+              <ul class="mt-6 space-y-3 text-sm text-white/85 border-t border-white/10 pt-6">
+                <li class="flex items-start gap-2.5 font-medium text-brass"><span class="mt-0.5">+</span><span>Tudo do Intermediário, mais:</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-brass mt-0.5">—</span><span>Arquitetura dedicada e integrações personalizadas</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-brass mt-0.5">—</span><span>Painéis executivos em tempo real</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-brass mt-0.5">—</span><span>Fluxos de IA proprietários sob demanda</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-brass mt-0.5">—</span><span>Acompanhamento contínuo de escala</span></li>
+              </ul>
+            </div>
+            <div class="mt-8">
+              <a href="demo.html#alto-padrao/plataforma" class="inline-flex items-center justify-between w-full min-h-[48px] text-sm font-medium text-white hover:text-brass border-t border-white/10 transition-colors">
+                <span>Abrir demonstração</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+  <button type="button" data-select-interest="Alto Padrão" class="tier-cta inline-flex items-center justify-between w-full text-sm font-medium text-brass hover:text-white border-t border-white/10 min-h-[48px] transition-colors">
+              <span>Falar sobre projeto Alto Padrão</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Demonstrações -->
+    <section id="demos" class="py-20 border-t border-hairline bg-stone/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl space-y-3 reveal">
+          <p class="mono-label text-brassInk">02 / Demonstrações</p>
+          <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+            Site e plataforma de cada nível, <em class="italic text-pine">abertos para você testar.</em>
+          </h2>
+          <p class="text-[15px] text-muted leading-relaxed">
+            Sem cadastro. Clique, atenda um paciente fictício e veja como o site e o sistema conversam entre si.
+          </p>
+        </div>
+
+        <!-- Nível Básico: projeto real, em destaque -->
+        <article class="mt-10 rounded-2xl border border-hairline bg-white p-5 sm:p-8 grid lg:grid-cols-12 gap-8 lg:gap-10 items-center reveal">
+          <a href="demo.html#basico/plataforma" tabindex="-1" aria-hidden="true" class="block lg:col-span-7 rounded-xl bg-stone p-3 sm:p-5">
+            <div class="relative pb-[9%] pr-[7%]">
+              <div class="rounded-xl border border-hairline overflow-hidden bg-white shadow-[0_20px_50px_-30px_rgba(20,24,23,0.25)] ">
+                <img src="img/basico-plataforma.webp" alt="" width="1400" height="875" loading="lazy" decoding="async" class="block w-full h-auto" />
+              </div>
+              <div class="absolute right-0 bottom-0 w-[23%] rounded-[1.1rem] border-[3px] sm:border-4 border-ink overflow-hidden bg-ink">
+                <img src="img/basico-site.webp" alt="" width="560" height="1149" loading="lazy" decoding="async" class="block w-full h-auto rounded-[0.8rem]" />
+              </div>
+            </div>
+          </a>
+          <div class="lg:col-span-5">
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <p class="mono-label text-brassInk">Nível 01 · Básico</p>
+              <p class="text-xs font-medium text-pine bg-pine/10 px-3 py-1 rounded-full">Projeto real</p>
+            </div>
+            <h3 class="font-serif-display text-4xl text-ink mt-3">Dr. Lucas Barbosa</h3>
+            <p class="text-sm text-muted mt-1">Saúde e estética avançada, São Félix do Araguaia (MT)</p>
+            <p class="text-[15px] text-muted mt-4 leading-relaxed">Site e sistema criados para um profissional que atende sozinho. Aqui você abre a versão de demonstração, com pacientes fictícios.</p>
+            <p class="text-sm font-semibold text-ink mt-5">Experimente</p>
+            <ul class="mt-2 space-y-2 text-sm text-ink/90">
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Iniciar um atendimento guiado, com mapa de aplicação</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Abrir um prontuário com linha do tempo</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Responder a lista de espera do WhatsApp</span></li>
+            </ul>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="demo.html#basico/plataforma" class="inline-flex items-center justify-center bg-pine hover:bg-pineHover text-white text-sm font-medium px-5 min-h-[44px] rounded-full transition-colors">Abrir a plataforma</a>
+              <a href="demo.html#basico/site" class="inline-flex items-center justify-center border border-pine/40 hover:border-pine text-pine text-sm font-medium px-5 min-h-[44px] rounded-full transition-colors">Ver o site</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="mt-6 grid lg:grid-cols-2 gap-6">
+          <article class="rounded-2xl border border-hairline bg-white p-5 sm:p-6 flex flex-col reveal">
+            <a href="demo.html#intermediario/plataforma" tabindex="-1" aria-hidden="true" class="block rounded-xl bg-stone p-3 sm:p-4">
+              <div class="rounded-xl border border-hairline overflow-hidden bg-white shadow-[0_20px_50px_-30px_rgba(20,24,23,0.25)] ">
+                <img src="img/intermediario-plataforma.webp" alt="" width="1200" height="750" loading="lazy" decoding="async" class="block w-full h-auto" />
+              </div>
+            </a>
+            <div class="pt-6 px-1 flex flex-col grow">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p class="mono-label text-brassInk">Nível 02 · Intermediário</p>
+                <p class="text-xs text-muted">Demonstração, clínica fictícia</p>
+              </div>
+              <h3 class="font-serif-display text-3xl text-ink mt-2">Clínica Lumen</h3>
+              <p class="text-sm text-muted mt-1">Dermatologia, consultório com recepção</p>
+              <p class="text-sm font-semibold text-ink mt-5">Experimente</p>
+              <ul class="mt-2 mb-auto space-y-2 text-sm text-ink/90">
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Pedir um horário no site e vê-lo chegar em Solicitações</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Trocar a visão entre médico e recepção</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Conferir financeiro, documentos e estoque</span></li>
+              </ul>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="demo.html#intermediario/plataforma" class="inline-flex items-center justify-center bg-pine hover:bg-pineHover text-white text-sm font-medium px-5 min-h-[44px] rounded-full transition-colors">Abrir a plataforma</a>
+              <a href="demo.html#intermediario/site" class="inline-flex items-center justify-center border border-pine/40 hover:border-pine text-pine text-sm font-medium px-5 min-h-[44px] rounded-full transition-colors">Ver o site</a>
+            </div>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-hairline bg-white p-5 sm:p-6 flex flex-col reveal">
+            <a href="demo.html#alto-padrao/plataforma" tabindex="-1" aria-hidden="true" class="block rounded-xl bg-stone p-3 sm:p-4">
+              <div class="rounded-xl border border-hairline overflow-hidden bg-white shadow-[0_20px_50px_-30px_rgba(20,24,23,0.25)] ">
+                <img src="img/premium-plataforma.webp" alt="" width="1200" height="750" loading="lazy" decoding="async" class="block w-full h-auto" />
+              </div>
+            </a>
+            <div class="pt-6 px-1 flex flex-col grow">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <p class="mono-label text-brassInk">Nível 03 · Alto Padrão</p>
+                <p class="text-xs text-muted">Demonstração, clínica fictícia</p>
+              </div>
+              <h3 class="font-serif-display text-3xl text-ink mt-2">Instituto Alvor</h3>
+              <p class="text-sm text-muted mt-1">Medicina integrada, várias especialidades</p>
+              <p class="text-sm font-semibold text-ink mt-5">Experimente</p>
+              <ul class="mt-2 mb-auto space-y-2 text-sm text-ink/90">
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Abrir o painel da direção e a agenda da equipe</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Entrar no portal do paciente a partir do site</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-pine" aria-hidden="true">—</span><span>Ver a sala de teleconsulta e a trilha de auditoria</span></li>
+              </ul>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="demo.html#alto-padrao/plataforma" class="inline-flex items-center justify-center bg-pine hover:bg-pineHover text-white text-sm font-medium px-5 min-h-[44px] rounded-full transition-colors">Abrir a plataforma</a>
+              <a href="demo.html#alto-padrao/site" class="inline-flex items-center justify-center border border-pine/40 hover:border-pine text-pine text-sm font-medium px-5 min-h-[44px] rounded-full transition-colors">Ver o site</a>
+            </div>
+            </div>
+          </article>
+        </div>
+        <p class="mt-6 text-sm text-muted leading-relaxed max-w-3xl reveal">Os dados ficam só no seu navegador. Envio automático pelo WhatsApp, vídeo e assinatura digital são ativados na implantação de cada clínica.</p>
+      </div>
+    </section>
+
+    <!-- 03 / Sites -->
+    <section id="sites" class="py-20 border-t border-hairline bg-white">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl space-y-3 reveal">
+          <p class="mono-label text-brassInk">03 / Sites</p>
+          <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+            Um site à altura da <em class="italic text-pine">sua consulta.</em>
+          </h2>
+          <p class="text-[15px] text-muted leading-relaxed">
+            Antes de conhecer o consultório, o paciente conhece o site. Ele precisa transmitir o mesmo cuidado.
+          </p>
+        </div>
+
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-6">
+          <a href="demo.html#basico/site" class="group block reveal">
+            <div class="rounded-2xl bg-stone px-6 pt-8 h-[400px] sm:h-[440px] overflow-hidden">
+              <div class="mx-auto w-full max-w-[250px] rounded-t-[2rem] border-[6px] border-b-0 border-ink overflow-hidden bg-ink transition-transform duration-500 ease-out group-hover:-translate-y-2">
+                <img src="img/basico-site.webp" alt="Site Dr. Lucas Barbosa aberto no celular" width="560" height="1149" loading="lazy" decoding="async" class="block w-full h-auto rounded-t-[1.6rem]" />
+              </div>
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-3">
+              <div><p class="text-[15px] font-semibold text-ink">Dr. Lucas Barbosa</p><p class="text-sm text-muted">Estética avançada</p></div>
+              <span class="text-sm font-medium text-pine group-hover:underline whitespace-nowrap">Abrir site</span>
+            </div>
+          </a>
+          <a href="demo.html#intermediario/site" class="group block reveal">
+            <div class="rounded-2xl bg-stone px-6 pt-8 h-[400px] sm:h-[440px] overflow-hidden">
+              <div class="mx-auto w-full max-w-[250px] rounded-t-[2rem] border-[6px] border-b-0 border-ink overflow-hidden bg-ink transition-transform duration-500 ease-out group-hover:-translate-y-2">
+                <img src="img/intermediario-site.webp" alt="Site Clínica Lumen aberto no celular" width="560" height="1149" loading="lazy" decoding="async" class="block w-full h-auto rounded-t-[1.6rem]" />
+              </div>
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-3">
+              <div><p class="text-[15px] font-semibold text-ink">Clínica Lumen</p><p class="text-sm text-muted">Dermatologia</p></div>
+              <span class="text-sm font-medium text-pine group-hover:underline whitespace-nowrap">Abrir site</span>
+            </div>
+          </a>
+          <a href="demo.html#alto-padrao/site" class="group block reveal">
+            <div class="rounded-2xl bg-stone px-6 pt-8 h-[400px] sm:h-[440px] overflow-hidden">
+              <div class="mx-auto w-full max-w-[250px] rounded-t-[2rem] border-[6px] border-b-0 border-ink overflow-hidden bg-ink transition-transform duration-500 ease-out group-hover:-translate-y-2">
+                <img src="img/premium-site.webp" alt="Site Instituto Alvor aberto no celular" width="560" height="1149" loading="lazy" decoding="async" class="block w-full h-auto rounded-t-[1.6rem]" />
+              </div>
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-3">
+              <div><p class="text-[15px] font-semibold text-ink">Instituto Alvor</p><p class="text-sm text-muted">Medicina integrada</p></div>
+              <span class="text-sm font-medium text-pine group-hover:underline whitespace-nowrap">Abrir site</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="mt-10 grid md:grid-cols-3 gap-6 pt-8 border-t border-hairline reveal">
+          <div>
+            <h3 class="text-sm font-semibold text-ink">Estética que sustenta a consulta particular</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">Tipografia, imagem e texto no mesmo nível do atendimento presencial.</p>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold text-ink">Carregamento instantâneo no celular</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">O paciente chega pelo Instagram ou pelo Google e vê a página na hora.</p>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold text-ink">Caminho direto para o WhatsApp</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">De qualquer ponto da página, agendar fica a um toque.</p>
+          </div>
+        </div>
+
+        <p class="mt-8 text-sm text-muted">Clínica Lumen e Instituto Alvor são clínicas fictícias, criadas para demonstração.</p>
+      </div>
+    </section>
+
+    <!-- 04 / Consultoria em IA -->
+    <section id="ia" class="py-20 bg-mineral text-white">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+          <div class="max-w-2xl space-y-3">
+            <p class="mono-label text-brass">04 / Consultoria em IA</p>
+            <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-white">
+              IA aplicada na <em class="italic text-brass">rotina real</em> — sem ruído e sem promessa vazia.
+            </h2>
+            <p class="text-[15px] text-white/70 leading-relaxed">
+              Para clínicas e também para empresas de outras áreas que querem tecnologia trabalhando no dia a dia.
+            </p>
+          </div>
+          <button type="button" data-select-interest="Consultoria de IA" class="tier-cta inline-flex items-center justify-center border border-brass/60 hover:bg-brass text-white text-sm font-medium px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
+            Falar sobre consultoria →
+          </button>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 flex flex-col justify-between gap-6 reveal">
+            <div>
+              <span class="mono-label text-brass">01</span>
+              <h3 class="text-lg font-medium text-white mt-3">Atendimento e retorno inteligentes</h3>
+              <p class="text-sm text-white/70 mt-2 leading-relaxed">Triagem rápida, respostas iniciais e reativação de pacientes e clientes, sem parecer um robô genérico.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.04] border border-white/10 p-4">
+              <p class="mono-label text-[11px] text-brass">Na prática</p>
+              <p class="text-sm text-white/85 mt-1.5 leading-relaxed">O paciente que não voltou para o retorno recebe um convite cordial, revisado pela recepção.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 flex flex-col justify-between gap-6 reveal">
+            <div>
+              <span class="mono-label text-brass">02</span>
+              <h3 class="text-lg font-medium text-white mt-3">Menos rotina manual na gestão</h3>
+              <p class="text-sm text-white/70 mt-2 leading-relaxed">Automação de documentos, resumos, cobranças, planilhas e relatórios recorrentes.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.04] border border-white/10 p-4">
+              <p class="mono-label text-[11px] text-brass">Na prática</p>
+              <p class="text-sm text-white/85 mt-1.5 leading-relaxed">O relatório do mês chega pronto para conferir, em vez de ser montado à mão.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 flex flex-col justify-between gap-6 reveal">
+            <div>
+              <span class="mono-label text-brass">03</span>
+              <h3 class="text-lg font-medium text-white mt-3">Treinamento prático da equipe</h3>
+              <p class="text-sm text-white/70 mt-2 leading-relaxed">Consultoria direta para a equipe usar IA com método e segurança de dados no dia a dia.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.04] border border-white/10 p-4">
+              <p class="mono-label text-[11px] text-brass">Na prática</p>
+              <p class="text-sm text-white/85 mt-1.5 leading-relaxed">Cada pessoa aprende nas próprias tarefas e sabe exatamente quais dados não deve compartilhar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Método e 06 / Sobre -->
+    <section id="metodo" class="py-20 border-t border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl space-y-3 reveal">
+          <p class="mono-label text-brassInk">05 / Método</p>
+          <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+            Do diagnóstico ao suporte, em <em class="italic text-pine">quatro passos.</em>
+          </h2>
+        </div>
+
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="border-t border-ink/20 pt-5 reveal">
+            <span class="mono-label text-pine">01</span>
+            <h3 class="text-base font-semibold text-ink mt-2">Diagnóstico da clínica</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">Entendemos a rotina, a equipe e o que hoje depende de papel, planilha ou memória.</p>
+          </div>
+          <div class="border-t border-ink/20 pt-5 reveal">
+            <span class="mono-label text-pine">02</span>
+            <h3 class="text-base font-semibold text-ink mt-2">Apresentação da arquitetura</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">Você vê o nível indicado, as telas e o escopo fechado antes de decidir.</p>
+          </div>
+          <div class="border-t border-ink/20 pt-5 reveal">
+            <span class="mono-label text-pine">03</span>
+            <h3 class="text-base font-semibold text-ink mt-2">Implantação assistida</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">Configuramos, migramos os dados e acompanhamos a equipe nos primeiros usos.</p>
+          </div>
+          <div class="border-t border-ink/20 pt-5 reveal">
+            <span class="mono-label text-pine">04</span>
+            <h3 class="text-base font-semibold text-ink mt-2">Suporte e evolução</h3>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">O sistema continua recebendo ajustes conforme a clínica cresce.</p>
+          </div>
+        </div>
+
+        <!-- 06 / Atendimento direto -->
+        <div id="sobre" class="mt-20 pt-16 border-t border-hairline">
+          <div class="max-w-2xl space-y-3 reveal">
+            <p class="mono-label text-brassInk">06 / Atendimento direto</p>
+            <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+              Você fala com quem <em class="italic text-pine">responde pelo projeto.</em>
+            </h2>
+          </div>
+
+          <div class="mt-10 grid md:grid-cols-2 gap-6">
+            <div class="bg-white border border-hairline rounded-2xl p-7 flex items-start gap-5 reveal">
+              <div class="w-14 h-14 rounded-full bg-pine text-white font-serif text-2xl flex items-center justify-center shrink-0">M</div>
+              <div>
+                <p class="mono-label text-brassInk">Comercial &amp; relacionamento com clínicas</p>
+                <h3 class="text-xl font-semibold text-ink mt-1">Miguel</h3>
+                <p class="text-sm text-muted mt-2 leading-relaxed">Conduz a apresentação dos sistemas e sites, entende o momento da clínica e estrutura a proposta sob medida.</p>
+              </div>
+            </div>
+
+            <div class="bg-white border border-hairline rounded-2xl p-7 flex items-start gap-5 reveal">
+              <div class="w-14 h-14 rounded-full bg-mineral text-brass font-serif text-2xl flex items-center justify-center shrink-0">A</div>
+              <div>
+                <p class="mono-label text-brassInk">Arquitetura de tecnologia, sistemas &amp; IA</p>
+                <h3 class="text-xl font-semibold text-ink mt-1">Arthur</h3>
+                <p class="text-sm text-muted mt-2 leading-relaxed">Lidera a engenharia, a segurança de dados, o design de interface e a entrega técnica de cada sistema e consultoria.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Dúvidas frequentes -->
+    <section id="duvidas" class="py-20 border-t border-hairline bg-white">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8">
+        <div class="space-y-3 reveal">
+          <p class="mono-label text-brassInk">07 / Dúvidas frequentes</p>
+          <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+            O que médicos e gestores costumam <em class="italic text-pine">perguntar antes.</em>
+          </h2>
+        </div>
+
+        <div class="mt-10 divide-y divide-hairline border-t border-b border-hairline reveal">
+          <div class="faq-item py-5" data-open="true">
+            <button type="button" aria-expanded="true" class="faq-trigger w-full min-h-[44px] flex items-center justify-between gap-4 text-left">
+              <span class="text-base font-medium text-ink">Vocês migram nossos pacientes e históricos do sistema atual ou de planilhas?</span>
+              <span class="faq-icon text-pine text-xl leading-none transition-transform duration-200">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="overflow-hidden">
+                <p class="text-sm text-muted pt-3 leading-relaxed">Sim. Fazemos a importação organizada da base de pacientes e dos dados essenciais na implantação assistida, sem interromper o atendimento da clínica.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item py-5" data-open="false">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full min-h-[44px] flex items-center justify-between gap-4 text-left">
+              <span class="text-base font-medium text-ink">Em quanto tempo a clínica começa a operar no sistema?</span>
+              <span class="faq-icon text-pine text-xl leading-none transition-transform duration-200">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="overflow-hidden">
+                <p class="text-sm text-muted pt-3 leading-relaxed">Os níveis Básico e Intermediário partem de arquiteturas já validadas, permitindo colocar a operação no ar em poucas semanas com treinamento prático da recepção e dos médicos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item py-5" data-open="false">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full min-h-[44px] flex items-center justify-between gap-4 text-left">
+              <span class="text-base font-medium text-ink">Os dados dos pacientes ficam seguros (LGPD) e pertencem à clínica?</span>
+              <span class="faq-icon text-pine text-xl leading-none transition-transform duration-200">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="overflow-hidden">
+                <p class="text-sm text-muted pt-3 leading-relaxed">Sim. Toda a base é estruturada com controle de acesso por perfil, rastreabilidade e propriedade integral dos dados e acessos em nome da própria clínica.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item py-5" data-open="false">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full min-h-[44px] flex items-center justify-between gap-4 text-left">
+              <span class="text-base font-medium text-ink">Como funciona o modelo de contratação e suporte?</span>
+              <span class="faq-icon text-pine text-xl leading-none transition-transform duration-200">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="overflow-hidden">
+                <p class="text-sm text-muted pt-3 leading-relaxed">Após uma breve conversa de diagnóstico, apresentamos o nível adequado com escopo, prazo e investimento claros — incluindo acompanhamento contínuo conforme a clínica evolui.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20 border-t border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div class="w-12 h-12 rounded-full bg-pine text-white font-serif text-xl flex items-center justify-center">M</div>
+            <h2 class="font-serif-display text-3xl sm:text-5xl leading-[1.08] text-ink">
+              Converse com o Miguel para ver os sistemas <em class="italic text-pine">em funcionamento.</em>
+            </h2>
+            <p class="text-sm text-muted leading-relaxed">
+              Mostramos as telas em uso, entendemos a rotina da sua clínica e indicamos apenas o que faz sentido agora.
+            </p>
+            <div class="pt-2 space-y-2.5">
+              <button id="direct-wa-btn" type="button" class="inline-flex items-center justify-center gap-2 bg-pine hover:bg-pineHover text-white text-sm font-medium px-6 py-3 rounded-full transition-colors">
+                <span>Chamar o Miguel no WhatsApp</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="text-xs text-muted">Resposta rápida em horário comercial.</p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="lg:col-span-7 bg-white border border-hairline rounded-2xl p-6 sm:p-8 space-y-5 reveal">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="nome" class="block text-sm font-medium text-ink mb-1.5">Nome</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required placeholder="Dr(a). ou gestor(a)" class="w-full rounded-lg border border-hairline bg-canvas/50 px-3.5 h-12 text-base text-ink placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-pine focus:border-pine" />
+              </div>
+              <div>
+                <label for="clinica" class="block text-sm font-medium text-ink mb-1.5">Clínica ou empresa</label>
+                <input id="clinica" name="clinica" type="text" autocomplete="organization" required placeholder="Nome da clínica" class="w-full rounded-lg border border-hairline bg-canvas/50 px-3.5 h-12 text-base text-ink placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-pine focus:border-pine" />
+              </div>
+            </div>
+
+            <div>
+              <label for="whatsapp" class="block text-sm font-medium text-ink mb-1.5">WhatsApp para retorno</label>
+              <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" minlength="10" required placeholder="(62) 99999-9999" class="w-full rounded-lg border border-hairline bg-canvas/50 px-3.5 h-12 text-base text-ink placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-pine focus:border-pine" />
+            </div>
+
+            <fieldset>
+              <legend class="block text-sm font-medium text-ink mb-2">Interesse principal</legend>
+              <div class="flex flex-wrap gap-2">
+                <label class="relative cursor-pointer"><input type="radio" name="interesse" value="Sistema Básico" class="peer absolute inset-0 w-full h-full opacity-0 cursor-pointer" /><span class="inline-flex items-center min-h-[44px] text-sm px-4 rounded-full border border-hairline bg-canvas text-muted transition-colors peer-hover:text-ink peer-checked:border-pine peer-checked:bg-pine peer-checked:text-white peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-pine">Sistema Básico</span></label>
+                <label class="relative cursor-pointer"><input type="radio" name="interesse" value="Intermediário" checked class="peer absolute inset-0 w-full h-full opacity-0 cursor-pointer" /><span class="inline-flex items-center min-h-[44px] text-sm px-4 rounded-full border border-hairline bg-canvas text-muted transition-colors peer-hover:text-ink peer-checked:border-pine peer-checked:bg-pine peer-checked:text-white peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-pine">Intermediário</span></label>
+                <label class="relative cursor-pointer"><input type="radio" name="interesse" value="Alto Padrão" class="peer absolute inset-0 w-full h-full opacity-0 cursor-pointer" /><span class="inline-flex items-center min-h-[44px] text-sm px-4 rounded-full border border-hairline bg-canvas text-muted transition-colors peer-hover:text-ink peer-checked:border-pine peer-checked:bg-pine peer-checked:text-white peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-pine">Alto Padrão</span></label>
+                <label class="relative cursor-pointer"><input type="radio" name="interesse" value="Site Institucional" class="peer absolute inset-0 w-full h-full opacity-0 cursor-pointer" /><span class="inline-flex items-center min-h-[44px] text-sm px-4 rounded-full border border-hairline bg-canvas text-muted transition-colors peer-hover:text-ink peer-checked:border-pine peer-checked:bg-pine peer-checked:text-white peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-pine">Site Institucional</span></label>
+                <label class="relative cursor-pointer"><input type="radio" name="interesse" value="Consultoria de IA" class="peer absolute inset-0 w-full h-full opacity-0 cursor-pointer" /><span class="inline-flex items-center min-h-[44px] text-sm px-4 rounded-full border border-hairline bg-canvas text-muted transition-colors peer-hover:text-ink peer-checked:border-pine peer-checked:bg-pine peer-checked:text-white peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-pine">Consultoria de IA</span></label>
+              </div>
+            </fieldset>
+
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <button type="submit" class="inline-flex items-center justify-center bg-pine hover:bg-pineHover text-white text-sm font-medium px-6 py-3 rounded-full transition-colors">
+                Enviar pelo WhatsApp →
+              </button>
+              <p class="text-[11px] text-muted">Usamos estes dados apenas para responder ao seu contato.</p>
+            </div>
+            <div id="aviso-envio" role="status" class="hidden border-t border-hairline pt-5 space-y-2">
+              <p id="aviso-titulo" class="text-sm font-semibold text-ink"></p>
+              <p id="aviso-texto" class="text-sm text-muted bg-canvas rounded-lg p-4 leading-relaxed"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-mineral text-white/75 border-t border-white/10 py-12">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="space-y-1.5">
+        <p class="font-sans font-semibold text-sm tracking-[0.22em] text-white">ALIDADE</p>
+        <p class="text-xs text-white/70">© 2026 Alidade. Tecnologia para clínicas e empresas.</p>
+      </div>
+      <div class="flex flex-wrap gap-5 text-xs">
+        <a href="#sistemas" class="hover:text-white transition-colors">Sistemas</a>
+        <a href="#sites" class="hover:text-white transition-colors">Sites</a>
+        <a href="#ia" class="hover:text-white transition-colors">Consultoria em IA</a>
+        <a href="#metodo" class="hover:text-white transition-colors">Método</a>
+        <a href="#sobre" class="hover:text-white transition-colors">Sobre</a>
+        <a href="#contato" class="hover:text-white transition-colors">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" role="status" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-mineral text-white border border-white/15 rounded-xl px-4 py-3.5 shadow-2xl text-xs leading-relaxed">
+    <p id="toast-title" class="font-semibold text-brass"></p>
+    <p id="toast-body" class="text-white/85 mt-1"></p>
+  </div>
 
 </body>
 </html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demonstração | Alidade</title>
+  <meta name="description" content="Teste o site e a plataforma de cada nível da Alidade, com dados fictícios." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#141817" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..600&display=swap" />
+  <script src="config.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body class="h-full overflow-hidden flex flex-col">
+  <header class="bg-mineral text-white px-3 sm:px-5 py-2 grid grid-cols-[auto_minmax(0,1fr)_auto] lg:grid-cols-[1fr_auto_auto_1fr] items-center gap-x-3 gap-y-2 lg:gap-x-4">
+    <a href="./#demos" class="inline-flex items-center gap-2.5 min-h-[44px] pr-1 lg:justify-self-start" aria-label="Voltar para o site da Alidade">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="1.35" stroke-linecap="round" aria-hidden="true">
+        <path d="M19.5 12A7.5 7.5 0 1 1 12 4.5" stroke="currentColor" /><path d="M6.500 17.500L18.500 5.500" stroke="#C9AE80" /><circle cx="12" cy="12" r="1.400" fill="currentColor" />
+      </svg>
+      <span class="hidden lg:inline font-semibold text-sm tracking-[0.22em]">ALIDADE</span>
+    </a>
+
+    <label class="block">
+      <span class="sr-only">Nível</span>
+      <select id="nivel" class="w-full lg:w-[290px] h-11 rounded-full border border-white/25 bg-mineral text-white text-base lg:text-sm font-medium px-4">
+        <option value="basico">Básico: Dr. Lucas Barbosa</option>
+        <option value="intermediario">Intermediário: Clínica Lumen</option>
+        <option value="alto-padrao">Alto Padrão: Instituto Alvor</option>
+      </select>
+    </label>
+
+    <div role="group" aria-label="O que ver" class="order-last lg:order-none col-span-3 lg:col-span-1 grid grid-cols-2 rounded-full bg-white/10 p-1 text-sm font-medium">
+      <button type="button" data-tela="site" class="min-h-[40px] lg:min-h-[36px] px-5 rounded-full text-white/80 hover:text-white aria-pressed:bg-canvas aria-pressed:text-ink transition-colors">Site</button>
+      <button type="button" data-tela="plataforma" class="min-h-[40px] lg:min-h-[36px] px-5 rounded-full text-white/80 hover:text-white aria-pressed:bg-canvas aria-pressed:text-ink transition-colors">Plataforma</button>
+    </div>
+
+    <a id="falar" href="./#contato" class="justify-self-end inline-flex items-center justify-center min-h-[44px] px-4 rounded-full border border-brass hover:bg-brass/30 text-sm font-medium whitespace-nowrap transition-colors">Falar com o Miguel<span class="hidden xl:inline">&nbsp;sobre este nível</span></a>
+  </header>
+
+  <main id="palco" class="relative grow bg-stone">
+    <p id="abrindo" role="status" class="absolute inset-0 grid place-content-center text-muted text-[15px] px-6 text-center"></p>
+  </main>
+  <noscript><p class="p-6">Ative o JavaScript para abrir as demonstrações.</p></noscript>
+</body>
+</html>
