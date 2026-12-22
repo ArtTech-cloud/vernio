@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERNIO | Engenharia de precisão para negócios que precisam escalar</title>
+<meta name="description" content="Sistemas sob medida, sites de alto padrão e consultoria prática de IA para eliminar gargalos da sua operação.">
+<meta name="theme-color" content="#0D0E10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="VERNIO">
+<meta property="og:title" content="Engenharia de precisão para negócios que precisam escalar">
+<meta property="og:description" content="Sistemas sob medida, sites de alto padrão e consultoria prática de IA para eliminar gargalos da sua operação.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:opsz,wght@14..32,400..600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Símbolo: duas escalas de passo diferente. Só o traço central coincide. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="simbolo" viewBox="0 0 32 32">
+    <path d="M2 4v11M9 4v11M23 4v11M30 4v11M5 17v11M10.5 17v11M21.5 17v11M27 17v11" stroke="currentColor" stroke-width="2" fill="none"/>
+    <path d="M16 1v30" stroke="#E85D2A" stroke-width="2.5" fill="none"/>
+  </symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="VERNIO, início">
+    <svg aria-hidden="true"><use href="#simbolo"/></svg><span>VERNIO</span>
+  </a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#sistemas">Sistemas</a>
+    <a href="#sites">Sites</a>
+    <a href="#ia">IA e escala</a>
+    <a href="#metodo">Método</a>
+    <a class="botao vazado" href="#contato">Pedir diagnóstico</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="hero-texto">
+    <h1>Engenharia de precisão para negócios que precisam escalar.</h1>
+    <div class="hero-apoio">
+      <p>Sistemas sob medida, sites de alto padrão e consultoria prática de IA para eliminar gargalos da sua operação.</p>
+      <div class="acoes">
+        <a class="botao" href="#contato">Pedir diagnóstico</a>
+        <a class="botao vazado" href="#sistemas">Ver o que fazemos</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="paquimetro">
+    <svg id="paquimetro" role="slider" tabindex="0" aria-label="Paquímetro: arraste ou use as setas para medir" aria-valuemin="0" aria-valuemax="50" aria-valuenow="0"></svg>
+    <div class="leitura">
+      <output id="leitura" class="mono" for="paquimetro">0,00</output>
+      <p>Arraste o cursor. O traço laranja é o único que coincide nas duas escalas, e é ele que dá a casa decimal.</p>
+    </div>
+  </div>
+</section>
+
+<section class="claro servicos">
+
+  <article id="sistemas" class="servico">
+    <div class="texto">
+      <p class="tag">01 / SISTEMAS</p>
+      <h2>Cinco planilhas viram um sistema só.</h2>
+      <p>Desenhamos o software em volta do jeito como sua empresa já trabalha. O dado entra uma vez, circula sozinho e chega certo em quem decide.</p>
+      <ul class="lista">
+        <li>Painéis e ERPs internos</li>
+        <li>Integração entre os sistemas que você já usa</li>
+        <li>Portais para clientes e fornecedores</li>
+        <li>Automação de rotinas e documentos</li>
+      </ul>
+    </div>
+    <div class="instrumento">
+      <div class="cabeca">
+        <h3>O caminho de um pedido</h3>
+        <div class="chave" role="group" aria-label="Cenário">
+          <button type="button" data-cenario="0" aria-pressed="true">Manual</button>
+          <button type="button" data-cenario="1" aria-pressed="false">Com sistema</button>
+        </div>
+      </div>
+      <div id="etapas" class="etapas"></div>
+      <p class="total"><span>Trabalho humano por pedido</span><output id="total-etapas" class="mono"></output></p>
+      <p class="nota">Exemplo ilustrativo. No diagnóstico, os tempos são os da sua operação.</p>
+    </div>
+  </article>
+
+  <article id="sites" class="servico">
+    <div class="texto">
+      <p class="tag">02 / SITES</p>
+      <h2>Alto padrão também se mede.</h2>
+      <p>Um site bonito que demora perde a visita antes de mostrar qualquer coisa. Projetamos identidade, texto e código juntos, para a página impressionar e abrir rápido.</p>
+      <ul class="lista">
+        <li>Sites institucionais e páginas de venda</li>
+        <li>Lojas e catálogos</li>
+        <li>Direção de arte e redação</li>
+        <li>Performance, SEO técnico e acessibilidade</li>
+      </ul>
+    </div>
+    <div class="instrumento escuro">
+      <div class="cabeca"><h3>Esta página, medida agora no seu navegador</h3></div>
+      <p class="medida"><output id="m-fcp" class="mono">…</output><span id="m-rotulo">até o primeiro conteúdo aparecer</span></p>
+      <div class="regua" aria-hidden="true"><i id="m-ponteiro"></i></div>
+      <p class="regua-legenda mono"><span>0 s</span><span id="m-limite">1,8 s: limite de “bom” do Google</span></p>
+      <dl class="dados">
+        <div><dt>Peso dos arquivos</dt><dd id="m-peso" class="mono">…</dd></div>
+        <div><dt>Arquivos carregados</dt><dd id="m-arquivos" class="mono">…</dd></div>
+        <div><dt>Bibliotecas de JavaScript</dt><dd class="mono">0</dd></div>
+        <div><dt>Cookies e rastreadores</dt><dd class="mono">0</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article id="ia" class="servico">
+    <div class="texto">
+      <p class="tag">03 / IA &amp; ESCALA</p>
+      <h2>IA aplicada onde a operação emperra.</h2>
+      <p>Começamos pela conta: quanto custa hoje a tarefa repetida? Se a automação se paga, implantamos junto com a sua equipe. Se não se paga, dizemos isso também.</p>
+      <ul class="lista">
+        <li>Mapa de gargalos e prioridades</li>
+        <li>Triagem e resposta de atendimento</li>
+        <li>Leitura de notas, contratos e planilhas</li>
+        <li>Treinamento da equipe no uso diário</li>
+      </ul>
+    </div>
+    <form class="instrumento" id="calculadora">
+      <div class="cabeca"><h3>Quanto custa a sua tarefa repetida?</h3></div>
+      <div class="campo-faixa">
+        <label for="c-pessoas">Pessoas que fazem a tarefa</label><output id="o-pessoas" class="mono" for="c-pessoas"></output>
+        <input type="range" id="c-pessoas" min="1" max="30" value="4">
+      </div>
+      <div class="campo-faixa">
+        <label for="c-minutos">Tempo de cada uma, por dia</label><output id="o-minutos" class="mono" for="c-minutos"></output>
+        <input type="range" id="c-minutos" min="5" max="240" step="5" value="45">
+      </div>
+      <div class="campo-faixa">
+        <label for="c-custo">Custo da hora de trabalho</label><output id="o-custo" class="mono" for="c-custo"></output>
+        <input type="range" id="c-custo" min="10" max="200" step="5" value="35">
+      </div>
+      <div class="resultado">
+        <p><output id="r-horas" class="mono"></output><span>por mês</span></p>
+        <p><output id="r-ano" class="mono"></output><span>por ano</span></p>
+      </div>
+      <p class="nota">Conta com 21 dias úteis por mês. <a href="#contato" id="levar">Levar estes números para o diagnóstico</a></p>
+    </form>
+  </article>
+</section>
+
+<section class="nome">
+  <svg class="nome-arte" viewBox="0 0 32 32" aria-hidden="true"><use href="#simbolo"/></svg>
+  <div class="nome-texto">
+    <h2>Em 1631, Pierre Vernier pôs uma segunda escala ao lado da régua. Passou a ser possível ler o que existe entre dois traços.</h2>
+    <div class="duas">
+      <p>É nesse intervalo que um negócio perde tempo: o pedido digitado duas vezes, o cliente que esperou, a planilha que só uma pessoa entende. De longe, tudo parece funcionar.</p>
+      <p>Um código genérico para na régua. A VERNIO entra no detalhe técnico que faz a operação andar mais rápido, com menos erro e espaço para crescer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="claro metodo" id="metodo">
+  <h2>Primeiro medimos. Depois construímos.</h2>
+  <ol class="passos">
+    <li><h3>Medir</h3><p>Acompanhamos a operação de perto e cronometramos onde ela para.</p><p class="entrega">Você recebe: mapa de gargalos com custo estimado</p></li>
+    <li><h3>Projetar</h3><p>Desenhamos a solução em telas navegáveis, antes de escrever código.</p><p class="entrega">Você recebe: protótipo, escopo e preço fechados</p></li>
+    <li><h3>Construir</h3><p>Entregamos em partes que já podem ser usadas, com a sua equipe testando.</p><p class="entrega">Você recebe: versões em uso durante o projeto</p></li>
+    <li><h3>Ajustar</h3><p>Medimos de novo, comparamos com o início e corrigimos o que sobrou.</p><p class="entrega">Você recebe: relatório de antes e depois</p></li>
+  </ol>
+
+  <div class="tolerancias">
+    <div>
+      <h2>Tolerâncias de projeto</h2>
+      <p>Toda peça de precisão sai com uma folha de limites aceitáveis. Os nossos projetos também.</p>
+    </div>
+    <dl>
+      <div><dt>Velocidade</dt><dd><b class="mono">≤ 2,5 s</b> para o conteúdo principal aparecer (LCP)</dd></div>
+      <div><dt>Estabilidade</dt><dd><b class="mono">≤ 0,1</b> de deslocamento de layout (CLS)</dd></div>
+      <div><dt>Acessibilidade</dt><dd><b class="mono">WCAG 2.2 AA</b> como piso, em todas as telas</dd></div>
+      <div><dt>Propriedade</dt><dd><b class="mono">100%</b> do código e dos acessos em nome do cliente</dd></div>
+      <div><dt>Decisões de IA</dt><dd><b class="mono">1 pessoa</b> responsável por toda decisão sensível</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="contato-texto">
+    <h2>Onde a sua operação perde tempo?</h2>
+    <p>Conte em poucas linhas. A primeira conversa serve para entender o gargalo e dizer se faz sentido trabalharmos juntos.</p>
+  </div>
+  <form id="form-contato">
+    <fieldset>
+      <legend>Assunto</legend>
+      <div class="opcoes">
+        <label><input type="radio" name="assunto" value="Sistemas"><span>Sistemas</span></label>
+        <label><input type="radio" name="assunto" value="Sites"><span>Sites</span></label>
+        <label><input type="radio" name="assunto" value="IA e escala"><span>IA e escala</span></label>
+        <label><input type="radio" name="assunto" value="Ainda não sei" checked><span>Ainda não sei</span></label>
+      </div>
+    </fieldset>
+    <div class="par">
+      <p><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></p>
+      <p><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization"></p>
+    </div>
+    <p><label for="f-retorno">E-mail ou WhatsApp para retorno</label><input id="f-retorno" name="retorno" required></p>
+    <p><label for="f-mensagem">O que trava hoje?</label><textarea id="f-mensagem" name="mensagem" rows="4" required></textarea></p>
+    <button class="botao" type="submit">Pedir diagnóstico</button>
+    <div id="pronta" class="pronta" role="status" hidden>
+      <p id="pronta-aviso"></p>
+      <pre id="pronta-texto"></pre>
+      <button class="botao vazado" type="button" id="copiar">Copiar mensagem</button>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <div class="rodape-linha">
+    <p>Sistemas, sites e IA aplicada.</p>
+    <nav aria-label="Rodapé">
+      <a href="#sistemas">Sistemas</a><a href="#sites">Sites</a><a href="#ia">IA e escala</a><a href="#metodo">Método</a><a href="#contato">Contato</a>
+    </nav>
+    <p>© <span id="ano">2026</span> VERNIO</p>
+  </div>
+  <svg class="assinatura" viewBox="0 0 1000 170" role="img" aria-label="VERNIO"><text x="500" y="166" text-anchor="middle" textLength="990" lengthAdjust="spacing">VERNIO</text></svg>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
