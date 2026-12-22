@@ -6,18 +6,10 @@ if (['#sistemas', '#demos', '#sites', '#ia', '#metodo'].includes(location.hash) 
   location.replace('sistemas.html' + location.hash);
 }
 
-/* 2. Momento da clínica: destaca o nível indicado */
-$$('.stage-btn').forEach(botao => botao.addEventListener('click', () => {
-  $$('.stage-btn').forEach(b => {
-    const on = b === botao;
-    b.className = 'stage-btn text-sm font-medium px-4 min-h-[44px] rounded-full border transition-all ' + (on ? 'border-pine bg-pine text-white' : 'border-hairline bg-white text-muted hover:text-ink');
-    b.setAttribute('aria-pressed', on);
-  });
-  for (const nivel of ['basico', 'intermediario', 'altopadrao']) {
-    const on = nivel === botao.dataset.stage, cartao = $('card-' + nivel);
-    cartao.classList.toggle(nivel === 'altopadrao' ? 'tier-highlight-dark' : 'tier-highlight', on);
-    cartao.querySelector('[data-badge]').classList.toggle('hidden', !on);
-  }
+/* 2. Sistemas: a mesma clínica vista por cada pessoa */
+$$('[data-tela]').forEach(botao => botao.addEventListener('click', () => {
+  $$('[data-tela]').forEach(b => b.setAttribute('aria-pressed', b === botao));
+  $$('[data-quadro]').forEach(q => q.classList.toggle('hidden', q.dataset.quadro !== botao.dataset.tela));
 }));
 
 /* 3. Conta: glosa estimada e o que cobre a mensalidade */
@@ -82,18 +74,7 @@ if ($('contact-form')) {
   });
 }
 
-/* 5. Dúvidas (sistemas.html): uma aberta por vez */
-$$('.faq-trigger').forEach(t => t.addEventListener('click', () => {
-  const abrir = t.closest('.faq-item').dataset.open !== 'true';
-  $$('.faq-item').forEach(i => {
-    i.dataset.open = false;
-    i.querySelector('.faq-trigger').setAttribute('aria-expanded', false);
-  });
-  t.closest('.faq-item').dataset.open = abrir;
-  t.setAttribute('aria-expanded', abrir);
-}));
-
-/* 6. Menu no celular */
+/* 5. Menu no celular */
 {
   const botao = $('menu-toggle'), menu = $('mobile-menu');
   const abrir = sim => {
@@ -106,16 +87,4 @@ $$('.faq-trigger').forEach(t => t.addEventListener('click', () => {
   addEventListener('keydown', e => {
     if (e.key === 'Escape' && !menu.classList.contains('hidden')) { abrir(false); botao.focus(); }
   });
-}
-
-/* 7. Entrada suave ao rolar */
-{
-  const alvos = $$('.reveal');
-  if (!('IntersectionObserver' in window)) alvos.forEach(el => el.classList.add('visible'));
-  else {
-    const obs = new IntersectionObserver(entradas => entradas.forEach(({ isIntersecting, target }) => {
-      if (isIntersecting) { target.classList.add('visible'); obs.unobserve(target); }
-    }), { threshold: .05 });
-    alvos.forEach(el => obs.observe(el));
-  }
 }
