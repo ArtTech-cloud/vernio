@@ -2,3 +2,5 @@
 node_modules/
 # código de referência, com número de WhatsApp de exemplo
 alidade_*.html
+# estratégia e roteiros de venda: o repositório alimenta o site público
+comercial/

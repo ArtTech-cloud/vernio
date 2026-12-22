@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demonstração da assistente | Alidade</title>
+  <meta name="description" content="Um dia da Assistente Alidade: o resumo do médico, a fila da recepção e o demonstrativo do convênio. Dados fictícios." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#1E443B" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400..600&display=swap" />
+  <script src="demo-convenio.js" defer></script>
+  <script src="assistente.js" defer></script>
+</head>
+<body class="bg-canvas text-ink">
+  <header class="sticky top-0 z-40 bg-pine text-white">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="./" class="font-semibold text-sm tracking-[0.22em] min-h-[44px] flex items-center" aria-label="Voltar para o site da Alidade">ALIDADE</a>
+      <a href="./#contato" class="inline-flex items-center min-h-[44px] px-5 rounded-full bg-canvas text-ink text-sm font-medium whitespace-nowrap">Falar com o Miguel</a>
+    </div>
+    <div class="border-t border-white/15">
+      <div class="max-w-6xl mx-auto px-2 sm:px-8 grid grid-cols-3 sm:flex sm:gap-8" role="group" aria-label="Cenas da demonstração">
+        <button type="button" data-cena="medico" class="min-h-[52px] px-1 text-[15px] font-medium text-white/75 border-b-[3px] border-transparent aria-pressed:text-white aria-pressed:border-white">Médica, 7h</button>
+        <button type="button" data-cena="recepcao" class="min-h-[52px] px-1 text-[15px] font-medium text-white/75 border-b-[3px] border-transparent aria-pressed:text-white aria-pressed:border-white">Recepção</button>
+        <button type="button" data-cena="convenio" class="min-h-[52px] px-1 text-[15px] font-medium text-white/75 border-b-[3px] border-transparent aria-pressed:text-white aria-pressed:border-white">Convênio</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-5 sm:px-8 py-10 sm:py-14">
+    <section data-painel="medico" class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <div>
+        <h1 class="font-serif-display text-4xl sm:text-5xl leading-[1.06]">A médica abre o celular e já sabe o que está pendente</h1>
+        <p class="mt-5 text-[17px] leading-relaxed text-muted max-w-lg">Um resumo por dia, antes da primeira consulta. Só entra o que pode virar falta, glosa ou prazo perdido. Toque nas perguntas para conversar.</p>
+        <p class="mt-4 text-[17px] leading-relaxed text-muted max-w-lg">Os pacientes aparecem só pelas iniciais.</p>
+        <button type="button" data-ir="recepcao" class="botao mt-8">Ver o que a recepção recebe</button>
+      </div>
+      <div data-celular class="min-h-[570px]"></div>
+    </section>
+
+    <section data-painel="recepcao" class="hidden grid lg:grid-cols-[5fr_7fr] gap-10 lg:gap-16 items-start">
+      <div class="lg:sticky lg:top-40">
+        <h1 class="font-serif-display text-4xl sm:text-5xl leading-[1.06]">A secretária aprova. Nada sai sozinho.</h1>
+        <p class="mt-5 text-[17px] leading-relaxed text-muted max-w-lg">A assistente encontra a pendência e prepara a mensagem. A Paula lê, muda o que quiser e decide.</p>
+        <p id="fila-estado" role="status" tabindex="-1" class="mt-8 text-xl font-semibold text-pine outline-none"></p>
+        <button type="button" data-ir="convenio" class="botao mt-6">Ver o dia do pagamento</button>
+      </div>
+      <ul id="fila" class="divide-y divide-hairline border-y border-hairline"></ul>
+    </section>
+
+    <section data-painel="convenio" class="hidden">
+      <div class="max-w-3xl">
+        <h1 class="font-serif-display text-4xl sm:text-5xl leading-[1.06]">O convênio pagou menos. A assistente mostra onde e o que fazer.</h1>
+        <p class="mt-5 text-[17px] leading-relaxed text-muted">Este é um demonstrativo da Operadora Aurora, emitido em 01/10/2026. O documento é inventado. A análise é a resposta real do nosso agente para ele. Onde aparece CART, a carteirinha foi escondida antes de a IA ler.</p>
+      </div>
+      <div class="mt-8"><button type="button" id="conferir" class="botao">Conferir o demonstrativo</button></div>
+      <p id="achado" tabindex="-1" role="status" class="mt-8 text-xl sm:text-2xl leading-snug text-pine max-w-3xl outline-none empty:hidden"></p>
+      <div class="mt-8 grid lg:grid-cols-2 gap-10 items-start">
+        <table class="w-full bg-white border border-hairline text-[15px]">
+          <thead><tr class="text-sm text-muted"><th scope="col" class="text-left font-medium py-3 pl-3 pr-2">Atendimento</th><th scope="col" class="text-right font-medium py-3 px-2">Cobrado</th><th scope="col" class="text-right font-medium py-3 pl-2 pr-3">Glosado</th></tr></thead>
+          <tbody id="demonstrativo"></tbody>
+        </table>
+        <div id="resultado" class="hidden"><div id="detalhe" class="scroll-mt-32"></div>
+          <a href="./#contato" class="botao mt-8">Quero ver isso na minha clínica</a></div>
+      </div>
+    </section>
+
+    <p class="mt-14 pt-6 border-t border-hairline text-sm text-muted">Demonstração com clínica, pacientes e operadora fictícios. Nada é enviado. A assistente está em fase de piloto.</p>
+    <noscript><p class="mt-6">Ative o JavaScript para usar a demonstração.</p></noscript>
+  </main>
+</body>
+</html>

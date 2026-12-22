@@ -1,7 +1,7 @@
 // Para gerar styles.css depois de mudar classes no HTML ou no JS:
 //   npx tailwindcss@3.4.17 -i src/estilo.css -o styles.css --minify
 module.exports = {
-  content: ['./index.html', './demo.html', './main.js', './demo.js'],
+  content: ['./*.html', './main.js', './demo.js', './assistente.js', '!./alidade_*.html'],
   theme: {
     extend: {
       colors: {
